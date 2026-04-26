@@ -97,7 +97,7 @@ class ProfileCard extends StatelessWidget {
                   children: [
                     buildStat("50", "PROJECTS"),
                     buildDivider(),
-                    buildStat("4.0", "GPA"),
+                    buildStat("2.0", "GPA"),
                     buildDivider(),
                     buildStat("120", "TASKS"),
                   ],

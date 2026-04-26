@@ -1,0 +1,1 @@
+enum UiState { loading, empty, error, data }
